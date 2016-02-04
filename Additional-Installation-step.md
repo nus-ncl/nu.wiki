@@ -1,21 +1,20 @@
 Environment setup for Ubuntu
 ============================
-1. Get ruby from https://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.3.tar.bz2
-- ./configure
-- make 
-- make install 
+1 Get ruby from https://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.3.tar.bz2
++ ./configure
++ make 
++ make install 
 
 
-2.install rails 
-- gem install rails 
+2 install rails 
++ gem install rails 
 
 
-3. install bundler 
-- sudo apt-get install bundler
+3 install bundler 
++ sudo apt-get install bundler
  
 
-4. Link it to resolve missing file 
-- sudo ln -s /usr/bin/ruby /usr/local/bin/ruby.
+4 Link it to resolve missing file 
++ sudo ln -s /usr/bin/ruby /usr/local/bin/ruby.
 
-
-5. Continue the steps mentioned on readme.md
+5 Continue the steps mentioned on readme.md
