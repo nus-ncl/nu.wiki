@@ -18,7 +18,11 @@ Environment setup for Ubuntu
 5 Link it to resolve missing file 
 + sudo ln -s /usr/bin/ruby /usr/local/bin/ruby.
 
-6 Continue the steps mentioned on readme.md
+6 Go to config configuration, create a config file. Sample available
+
+7. create an user deter with the password deter in postgres
+
+8 Continue the steps mentioned on readme.md
 
 Troubleshooting 
 ===============
