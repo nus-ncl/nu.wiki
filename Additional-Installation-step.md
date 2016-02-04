@@ -13,8 +13,9 @@ Environment setup for Ubuntu
 3 install bundler 
 + sudo apt-get install bundler
  
+4 bundle install
 
-4 Link it to resolve missing file 
+5 Link it to resolve missing file 
 + sudo ln -s /usr/bin/ruby /usr/local/bin/ruby.
 
-5 Continue the steps mentioned on readme.md
+6 Continue the steps mentioned on readme.md
