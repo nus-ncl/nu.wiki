@@ -20,7 +20,12 @@ Environment setup for Ubuntu
 
 6 Go to config configuration, create a config file. Sample available
 
-7. create an user deter with the password deter in postgres
+7 create an user deter with the password deter in postgres
+
+8 change postgres authentication mode from peer to md5. The configuration file is located at /etc/postgresql/9.4/main/pg_hba.conf
+before: local  all      all          peer
+after: local  all      all          md5
+
 
 8 Continue the steps mentioned on readme.md
 
