@@ -19,3 +19,10 @@ Environment setup for Ubuntu
 + sudo ln -s /usr/bin/ruby /usr/local/bin/ruby.
 
 6 Continue the steps mentioned on readme.md
+
+Troubleshooting 
+===============
+If "An error occurred while installing pg (0.17.1), and Bundler cannot continue.
+Make sure that `gem install pg -v '0.17.1'` succeeds before bundling." is encountered, 
++ sudo apt-get install libpq-dev
++ sudo gem install pg -v '0.17.1'
