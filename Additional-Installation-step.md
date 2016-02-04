@@ -5,13 +5,17 @@ Environment setup for Ubuntu
 - make 
 - make install 
 
+
 2.install rails 
 - gem install rails 
+
 
 3. install bundler 
 - sudo apt-get install bundler
  
+
 4. Link it to resolve missing file 
 - sudo ln -s /usr/bin/ruby /usr/local/bin/ruby.
+
 
 5. Continue the steps mentioned on readme.md
