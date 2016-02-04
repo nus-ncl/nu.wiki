@@ -26,3 +26,6 @@ If "An error occurred while installing pg (0.17.1), and Bundler cannot continue.
 Make sure that `gem install pg -v '0.17.1'` succeeds before bundling." is encountered, 
 + sudo apt-get install libpq-dev
 + sudo gem install pg -v '0.17.1'
+
+If "There was an error while trying to load the gem 'uglifier'. (Bundler::GemRequireError)"
++ sudo apt-get install nodejs
